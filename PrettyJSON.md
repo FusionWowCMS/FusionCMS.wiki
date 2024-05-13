@@ -5,12 +5,12 @@ How to use
 <?php
 
 // Example data
-$data = array(
+$data = [
     "example" => "test",
-    "test" => array(
+    "test" => [
         "test" => "example"
-    )
-);
+    ]
+];
 
 // Load the file
 require_once('application/libraries/prettyjson.php');
