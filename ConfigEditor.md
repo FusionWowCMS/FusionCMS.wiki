@@ -1,15 +1,14 @@
 How to use
 ----------
 
-`<?php`
+```
+<?php
 
-`$fusionConfig = new ConfigEditor("application/modules/myModule/config/myConfig.php");`
-
-`$fusionConfig->set("key1", "value 1");`
-
-`$fusionConfig->set("key2", "value 2");`
-
-`$fusionConfig->save();`
+$fusionConfig = new ConfigEditor("application/modules/myModule/config/myConfig.php");
+$fusionConfig->set("key1", "value 1");
+$fusionConfig->set("key2", "value 2");
+$fusionConfig->save();
+```
 
 \_\_construct($file)
 --------------------
