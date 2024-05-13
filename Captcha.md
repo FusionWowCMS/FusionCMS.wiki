@@ -1,22 +1,23 @@
 How to use
 ----------
 
-`<?php`
+```
+<?php
 
-`require('path/to/libraries/captcha.php');`
+require_once('application/libraries/Captcha.php');
 
-`$captcha = new Captcha();`
+$captcha = new Captcha();
 
-`$captcha->generate();`
-`$captcha->output(70, 25);`
+$captcha->generate();
+$captcha->output(70, 25);
+```
 
-`if($captcha_value == $captcha->getValue())`
-
-`{`
-
-`// Correct captcha`
-
-`}`
+```
+if($captcha_value == $captcha->getValue())
+{
+// Correct captcha
+}
+```
 
 \_\_construct(\[$enable\])
 --------------------------
