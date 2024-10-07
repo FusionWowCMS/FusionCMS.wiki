@@ -39,9 +39,45 @@ First, download Laragon from the following link:
 
 Now your Laragon setup is ready with PHP 8.3 and Apache 2.4.62!
 
-
 ***
 
+# Installation Guide for Apache and PHP 8.3 on Linux
+
+## 1. Install Apache
+
+To install Apache on a Linux system (such as Ubuntu or Debian), follow these steps:
+
+1. **Update the package list:**
+   ```bash
+   sudo apt update
+
+2. **Install Apache:**
+   ```bash
+   sudo apt install apache2 -y
+
+3. **Start and enable Apache to run on boot:**
+   ```bash
+   sudo systemctl start apache2
+   sudo systemctl enable apache2
+
+4. **Verify Apache installation: Open your web browser and navigate to http://localhost. You should see the Apache default page.**
+
+## 2. Install and Configure Apache with PHP 8.3
+
+1. **To install PHP 8.3:**
+   ```bash
+   sudo add-apt-repository ppa:ondrej/php
+   sudo apt update
+
+2. **Enable the PHP 8.3 module for Apache:**
+   ```bash
+   sudo a2enmod php8.3
+
+3. **Restart Apache to apply changes:**
+   ```bash
+   sudo systemctl restart apache2
+
+***
 
 # Enabling PHP Extensions and Apache/Nginx Modules
 
