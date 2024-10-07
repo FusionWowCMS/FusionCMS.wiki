@@ -1,3 +1,4 @@
+# Install Laragon (For Windows)
 ## 1. Download Laragon
 First, download Laragon from the following link:
 
@@ -37,6 +38,9 @@ First, download Laragon from the following link:
    - To check the Apache version: run the command `httpd -v`.
 
 Now your Laragon setup is ready with PHP 8.3 and Apache 2.4.62!
+
+
+***
 
 
 # Enabling PHP Extensions and Apache/Nginx Modules
