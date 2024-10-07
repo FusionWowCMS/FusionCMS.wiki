@@ -1,4 +1,5 @@
 # Documentation
+* [Installation Guide](https://github.com/FusionWowCMS/FusionCMS/wiki/Installation-Guide)
 
 ## General topics
 
