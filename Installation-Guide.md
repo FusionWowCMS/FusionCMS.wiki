@@ -1,4 +1,4 @@
-# Install Laragon (For Windows)
+# Install Laragon on Windows
 ## 1. Download Laragon
 First, download Laragon from the following link:
 
@@ -41,7 +41,7 @@ Now your Laragon setup is ready with PHP 8.3 and Apache 2.4.62!
 
 ***
 
-# Installation Guide for Apache and PHP 8.3 on Linux
+# Install Apache and PHP 8.3 on Linux
 
 ## 1. Install Apache
 
