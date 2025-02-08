@@ -11,7 +11,7 @@ myModule
     config
         myConfig.php
     controllers
-        myController.php
+        MyController.php
     models
         myModel.php
     views
